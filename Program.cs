@@ -2,37 +2,37 @@
 Hero anastasia = new Hero("Анастасия", 90);
 Hero artem = new Hero("Артём", 120);
 
-// Console.WriteLine($"До вызовов: {yaroslav.Health}, {anastasia.Health}, {artem.Health}");
+Console.WriteLine($"До вызовов: {yaroslav.Health}, {anastasia.Health}, {artem.Health}");
 
-// yaroslav.TakeDamage(25);
-// anastasia.TakeDamage(30);
+yaroslav.TakeDamage(25);
+anastasia.TakeDamage(30);
 
-// Console.WriteLine($"После вызовов: {yaroslav.Health}, {anastasia.Health}, {artem.Health}");
+Console.WriteLine($"После вызовов: {yaroslav.Health}, {anastasia.Health}, {artem.Health}");
 
-// yaroslav.TakeDamage(-20);
-// Console.WriteLine($"После неверного урона: {yaroslav.Health}");
+yaroslav.TakeDamage(-20);
+Console.WriteLine($"После неверного урона: {yaroslav.Health}");
 
-// artem.TakeDamage(200);
-// Console.WriteLine($"После сильного урона, Артём: {artem.Health}");
-
-
-// yaroslav.Heal(10);
-// yaroslav.GainExperience(40);
-// yaroslav.GainExperience(25);
-
-// Console.WriteLine($"После лечения, Ярослав: {yaroslav.Health}");
-// Console.WriteLine($"Опыт Ярослава: {yaroslav.Experience}");
+artem.TakeDamage(200);
+Console.WriteLine($"После сильного урона, Артём: {artem.Health}");
 
 
-// bool yaroslavAlive = yaroslav.IsAlive();
-// Console.WriteLine($"Ярослав жив: {yaroslavAlive}");
-// Console.WriteLine($"Артём жив: {artem.IsAlive()}");
+yaroslav.Heal(10);
+yaroslav.GainExperience(40);
+yaroslav.GainExperience(25);
 
-// if (yaroslavAlive) {
-//     Console.WriteLine("Ярослав может продолжать приключение.");
-// } else {
-//     Console.WriteLine("Ярослав больше не может сражаться.");
-// }
+Console.WriteLine($"После лечения, Ярослав: {yaroslav.Health}");
+Console.WriteLine($"Опыт Ярослава: {yaroslav.Experience}");
+
+
+bool yaroslavAlive = yaroslav.IsAlive();
+Console.WriteLine($"Ярослав жив: {yaroslavAlive}");
+Console.WriteLine($"Артём жив: {artem.IsAlive()}");
+
+if (yaroslavAlive) {
+    Console.WriteLine("Ярослав может продолжать приключение.");
+} else {
+    Console.WriteLine("Ярослав больше не может сражаться.");
+}
 
 
 string info = yaroslav.GetInfo();
