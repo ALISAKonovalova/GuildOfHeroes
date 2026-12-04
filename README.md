@@ -32,7 +32,7 @@
 3. **Какие значения показали, что `0 <= Health <= MaxHealth` соблюдается?**
  В проверках `lowProbe` с health -100 получил Health=0, MaxHealth=100. А `highProbe` с health 5000 получил Health=200, MaxHealth=200.
 
-### Исправление ошибок (Пункт 9)
+### Исправление ошибок
 
 1. **Ошибка 1. Слишком открытое свойство:** `public int Health { get; set; }`
    - Исправление: заменили на `public int Health { get; private set; }`.
