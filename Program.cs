@@ -50,3 +50,22 @@ if (guild.Heroes.Count > 0) {
     }
     Console.WriteLine($"Самый здоровый: {strongest.Name} ({strongest.Health})");
 }
+
+
+//  Здоровее среднего
+if (guild.Heroes.Count > 0) {
+    int totalHealth = 0;
+    foreach (Hero hero in guild.Heroes) {
+        totalHealth += hero.Health;
+    }
+    int averageHealth = totalHealth / guild.Heroes.Count;
+    Console.WriteLine($"Среднее здоровье: {averageHealth}");
+
+    int aboveAverageCount = 0;
+    foreach (Hero hero in guild.Heroes) {
+        if (hero.Health > averageHealth) {
+            aboveAverageCount += 1;
+        }
+    }
+    Console.WriteLine($"Здоровее среднего: {aboveAverageCount}");
+}
